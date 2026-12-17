@@ -10,8 +10,8 @@ My research focuses on general equilibrium and financial markets, asset-price bu
 
 ## General equilibrium theory with and without financial constraints
 
-1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). **Journal of Mathematical Economics**. (Forthcoming.)
-   - Version 1, August 05, 2025; Version 2, September 02, 2025.
+1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://hal.science/hal-05199274v4/document). **Journal of Mathematical Economics**. (Forthcoming.)
+   - Version 1, August 05, 2025; Version 4: December 12, 2026.
 2. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
 3. Gourdel, P., Le Van, C., Pham, N.-S., Tran-Viet, C. (2026). [Hartman-Stampacchia theorem, Gale-Nikaidô-Debreu lemma, and Brouwer and Kakutani fixed-point theorems](https://doi.org/10.1007/s10957-026-02971-x). **Journal of Optimization Theory and Applications**, 209, 24 (2026).
 4.  Le Van, C., Pham, N.-S. (2025). [Equilibrium with non-convex preferences: some insights.](https://onlinelibrary.wiley.com/share/author/XCTP7MTSYWEI83YADT8U?target=10.1111/boer.70024) **Bulletin of Economic Research**.
@@ -34,8 +34,8 @@ My research focuses on general equilibrium and financial markets, asset-price bu
 
 ### (in general equilibrium models with infinite-lived agents and OLG models)
 
-1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). **Journal of Mathematical Economics**. (Forthcoming.)
-   - Version 1, August 05, 2025; Version 2, September 02, 2025.
+1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://hal.science/hal-05199274v4/document). **Journal of Mathematical Economics**. (Forthcoming.)
+   - Version 1, August 05, 2025; Version 4: December 12, 2026.
 2. Pham, N.-S., Toda, A. A. (2026). [Comment on 'Asset Bubbles and Overlapping Generations' by Jean Tirole](https://www.econometricsociety.org/publications/econometrica/2026/05/01/Comment-on-Asset-Bubbles-and-Overlapping-Generations-by-Jean-Tirole). **Econometrica**, Vol. 94, No. 3 (May, 2026), 1027-1044.
    - [Working paper version](https://arxiv.org/abs/2507.12477)
 3. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
