@@ -10,9 +10,11 @@ My research focuses on general equilibrium and financial markets, asset-price bu
 
 ## General equilibrium theory with and without financial constraints
 
-1. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
-2. Gourdel, P., Le Van, C., Pham, N.-S., Tran-Viet, C. (2026). [Hartman-Stampacchia theorem, Gale-Nikaidô-Debreu lemma, and Brouwer and Kakutani fixed-point theorems](https://doi.org/10.1007/s10957-026-02971-x). **Journal of Optimization Theory and Applications**, 209, 24 (2026).
-3.  Le Van, C., Pham, N.-S. (2025). [Equilibrium with non-convex preferences: some insights.](https://onlinelibrary.wiley.com/share/author/XCTP7MTSYWEI83YADT8U?target=10.1111/boer.70024) **Bulletin of Economic Research**.
+1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). **Journal of Mathematical Economics**. (Forthcoming.)
+   - Version 1, August 05, 2025; Version 2, September 02, 2025.
+2. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
+3. Gourdel, P., Le Van, C., Pham, N.-S., Tran-Viet, C. (2026). [Hartman-Stampacchia theorem, Gale-Nikaidô-Debreu lemma, and Brouwer and Kakutani fixed-point theorems](https://doi.org/10.1007/s10957-026-02971-x). **Journal of Optimization Theory and Applications**, 209, 24 (2026).
+4.  Le Van, C., Pham, N.-S. (2025). [Equilibrium with non-convex preferences: some insights.](https://onlinelibrary.wiley.com/share/author/XCTP7MTSYWEI83YADT8U?target=10.1111/boer.70024) **Bulletin of Economic Research**.
    - [Published version](https://onlinelibrary.wiley.com/share/author/XCTP7MTSYWEI83YADT8U?target=10.1111/boer.70024). Working paper version (2025): [Equilibrium with non-convex preferences: some insights.](https://arxiv.org/abs/2503.16890) ([First version, 2021.)](https://mpra.ub.uni-muenchen.de/106774/1/MPRA_paper_106774.pdf)
 4. Le, T., Le Van, C., Pham, N.-S.,  Saglam, C. (2024). [Sperner's lemma and competitive equilibrium with incomplete financial markets](https://doi.org/10.1016/j.econlet.2024.111720), **Economics Letters,** volume 328, May2024, 111720.
    - [Working paper version](https://hal.science/hal-04552148).
@@ -32,20 +34,22 @@ My research focuses on general equilibrium and financial markets, asset-price bu
 
 ### (in general equilibrium models with infinite-lived agents and OLG models)
 
-1. Pham, N.-S., Toda, A. A. (2026). [Comment on 'Asset Bubbles and Overlapping Generations' by Jean Tirole](https://www.econometricsociety.org/publications/econometrica/2026/05/01/Comment-on-Asset-Bubbles-and-Overlapping-Generations-by-Jean-Tirole). **Econometrica**, Vol. 94, No. 3 (May, 2026), 1027-1044.
+1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). **Journal of Mathematical Economics**. (Forthcoming.)
+   - Version 1, August 05, 2025; Version 2, September 02, 2025.
+2. Pham, N.-S., Toda, A. A. (2026). [Comment on 'Asset Bubbles and Overlapping Generations' by Jean Tirole](https://www.econometricsociety.org/publications/econometrica/2026/05/01/Comment-on-Asset-Bubbles-and-Overlapping-Generations-by-Jean-Tirole). **Econometrica**, Vol. 94, No. 3 (May, 2026), 1027-1044.
    - [Working paper version](https://arxiv.org/abs/2507.12477)
-2. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
-3. Pham, N.-S (2023). [Intertemporal equilibrium with physical capital and financial asset: role of dividend taxation](https://doi.org/10.1016/j.mathsocsci.2023.03.002), **Mathematical Social Sciences,** vol. 123, p. 95-104 (2023).
-4. Bosi, S., Ha-Huy, T., Pham, C.-T., Pham, N.-S. (2022). [Ascendant altruism and asset price bubbles](https://onlinelibrary.wiley.com/doi/full/10.1111/ijet.12330), **International Journal of Economic Theory,** vol. 18, Issue 4, p. 532-551 (2022). [Working paper version](https://ideas.repec.org/p/pra/mprapa/110522.html)
-5. Bosi, S., Le Van, C., Pham, N.-S. (2022). [Real indeterminacy and dynamics of asset price bubbles in general equilibrium](https://doi.org/10.1016/j.jmateco.2022.102651), **Journal of Mathematical Economics,**Volume 100, May 2022, 102651.
-6. Bosi, S., Ha-Huy, T., Pham, C.-T., Pham, N.-S. (2019). [Rational bubbles in altruistic economies: when Tirole meets Ramsey](https://ideas.repec.org/a/ebl/ecbull/eb-17-00928.html), **Economics Bulletin**, vol. 39(2), p. 816-829 (2019).
-7. Bosi, S., Le Van, C., Pham, N.-S. (2018). [Intertemporal equilibrium with heterogeneous agents, endogenous dividends and collateral constraints](https://www.sciencedirect.com/science/article/pii/S0304406818300156), **Journal of Mathematical Economics,** vol. 76, p. 1-20 (2018).
+3. Pham, N.-S. (2026). [The relationship between general equilibrium models with infinite-lived agents and overlapping generations models, and some applications](https://doi.org/10.1016/j.mathsocsci.2026.102553). **Mathematical Social Sciences** 142 (2026) 102553.
+4. Pham, N.-S (2023). [Intertemporal equilibrium with physical capital and financial asset: role of dividend taxation](https://doi.org/10.1016/j.mathsocsci.2023.03.002), **Mathematical Social Sciences,** vol. 123, p. 95-104 (2023).
+5. Bosi, S., Ha-Huy, T., Pham, C.-T., Pham, N.-S. (2022). [Ascendant altruism and asset price bubbles](https://onlinelibrary.wiley.com/doi/full/10.1111/ijet.12330), **International Journal of Economic Theory,** vol. 18, Issue 4, p. 532-551 (2022). [Working paper version](https://ideas.repec.org/p/pra/mprapa/110522.html)
+6. Bosi, S., Le Van, C., Pham, N.-S. (2022). [Real indeterminacy and dynamics of asset price bubbles in general equilibrium](https://doi.org/10.1016/j.jmateco.2022.102651), **Journal of Mathematical Economics,**Volume 100, May 2022, 102651.
+7. Bosi, S., Ha-Huy, T., Pham, C.-T., Pham, N.-S. (2019). [Rational bubbles in altruistic economies: when Tirole meets Ramsey](https://ideas.repec.org/a/ebl/ecbull/eb-17-00928.html), **Economics Bulletin**, vol. 39(2), p. 816-829 (2019).
+8. Bosi, S., Le Van, C., Pham, N.-S. (2018). [Intertemporal equilibrium with heterogeneous agents, endogenous dividends and collateral constraints](https://www.sciencedirect.com/science/article/pii/S0304406818300156), **Journal of Mathematical Economics,** vol. 76, p. 1-20 (2018).
    - We provide a characterization to check whether a sequence is an equilibrium or not; transversality conditions are proved. We introduce a theory of valuation of an asset that can be used as input by many producers.
    - See our working paper version ([PDF](https://ideas.repec.org/p/pra/mprapa/84905.html)) with omitted proofs (last step of the proof of part 2 of Proposition 1).
-8. Bosi, S., Ha-Huy, T., Le Van, C., Pham, C.-T., Pham, N.-S. (2018). [Financial bubbles and capital accumulation in altruistic economies,](https://www.sciencedirect.com/science/article/pii/S0304406818300120) **Journal of Mathematical Economics,** vol. 75, p. 125-139 (2018). Working paper version ([PDF](https://ideas.repec.org/p/pra/mprapa/84429.html)).
+9. Bosi, S., Ha-Huy, T., Le Van, C., Pham, C.-T., Pham, N.-S. (2018). [Financial bubbles and capital accumulation in altruistic economies,](https://www.sciencedirect.com/science/article/pii/S0304406818300120) **Journal of Mathematical Economics,** vol. 75, p. 125-139 (2018). Working paper version ([PDF](https://ideas.repec.org/p/pra/mprapa/84429.html)).
    - We study the global dynamics of capital stocks and asset values as well as the interplay between them in an OLG model.
-9. Bosi, S., Le Van, C., Pham, N.-S. (2017). [Asset bubbles and efficiency in a generalized two-sector model.](http://www.sciencedirect.com/science/article/pii/S0165489617300847) **Mathematical Social Sciences**, vol. 88, p. 37–48 (2017). Working paper version ([PDF](http://www.univ-evry.fr/modules/resources/download/default/Recherche/Les%20laboratoires/epee/wp/16-04.pdf))
-10. Le Van, C., Pham, N.-S. (2016). [Intertemporal equilibrium with financial asset and physical capital](http://link.springer.com/article/10.1007/s00199-015-0881-z?wt_mc=email.event.1.SEM.ArticleAuthorOnlineFirst), **Economic Theory**, vol. 62, p. 155-199 (2016). Working paper version ([PDF](ftp://mse.univ-paris1.fr/pub/mse/CES2014/14085R.pdf))
+10. Bosi, S., Le Van, C., Pham, N.-S. (2017). [Asset bubbles and efficiency in a generalized two-sector model.](http://www.sciencedirect.com/science/article/pii/S0165489617300847) **Mathematical Social Sciences**, vol. 88, p. 37–48 (2017). Working paper version ([PDF](http://www.univ-evry.fr/modules/resources/download/default/Recherche/Les%20laboratoires/epee/wp/16-04.pdf))
+11. Le Van, C., Pham, N.-S. (2016). [Intertemporal equilibrium with financial asset and physical capital](http://link.springer.com/article/10.1007/s00199-015-0881-z?wt_mc=email.event.1.SEM.ArticleAuthorOnlineFirst), **Economic Theory**, vol. 62, p. 155-199 (2016). Working paper version ([PDF](ftp://mse.univ-paris1.fr/pub/mse/CES2014/14085R.pdf))
     - We investigate the interaction between financial market and production sector, and rational bubbles of several assets.
 
 **Book chapters:**
@@ -54,9 +58,7 @@ My research focuses on general equilibrium and financial markets, asset-price bu
 
 **Working papers**:
 
-1. Bosi, S., Le Van, C., Pham, N.-S. (2025). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). (**R&R,**  **Journal of Mathematical Economics**)
-   - Version 1, August 05, 2025; Version 2, September 02, 2025.
-2. Pham, N.-S, Toda, A. A. (2026) [Long-Run Behavior of Equilibrium in Tirole (1985)'s Model with Dividend-Paying Asset.](https://arxiv.org/abs/2501.16560) (**R&R,**  **Journal of Economic Theory**)
+1. Pham, N.-S, Toda, A. A. (2026) [Long-Run Behavior of Equilibrium in Tirole (1985)'s Model with Dividend-Paying Asset.](https://arxiv.org/abs/2501.16560) (**Conditionally accepted**  **Journal of Economic Theory**)
    - Version 1:  27 Jan 2025
 
 ## Macroeconomics and financial markets
