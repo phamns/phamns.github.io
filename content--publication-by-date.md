@@ -3,8 +3,8 @@ Academic publications, manuscripts and working papers, arranged in reverse chron
 
 ## Peer-reviewed journal articles
 
-1. Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://arxiv.org/abs/2508.03230). **Journal of Mathematical Economics**. (Forthcoming.)
-   - Version 1, August 05, 2025; Version 2, September 02, 2025.
+1.  Bosi, S., Le Van, C., Pham, N.-S. (2026). [To Bubble or Not to Bubble: Asset Price Dynamics and Optimality in OLG Economies](https://hal.science/hal-05199274v4/document). **Journal of Mathematical Economics**. (Forthcoming.)
+   - Version 1, August 05, 2025; Version 4: December 12, 2026.
 2. Bosi, S., Desmarchelier, D., Pham, N.-S. (2026) [A note on first-order and transversality conditions in infinite-horizon continuous-time optimal control models](https://arxiv.org/abs/2603.26256). **Economics Letters**.
 3. Pham, N.-S., Toda, A. A. (2026). [Comment on 'Asset Bubbles and Overlapping Generations' by Jean Tirole](https://www.econometricsociety.org/publications/econometrica/2026/05/01/Comment-on-Asset-Bubbles-and-Overlapping-Generations-by-Jean-Tirole). **Econometrica**, Vol. 94, No. 3 (May, 2026), 1027-1044.
    - [Working paper version](https://arxiv.org/abs/2507.12477)
